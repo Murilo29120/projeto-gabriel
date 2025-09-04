@@ -1,0 +1,38 @@
+import pygame # type: ignore
+import os
+
+#Inicializando o Pygame
+pygame.init()
+
+#Definindo o tamanho da janela
+WIDTH, HEIGHT = 800, 600
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("Mover imagens com setas")
+
+#definindo a cor de fundo
+BG_COLOR = (30, 30, 40) #cor de fundo(um tom escuro)
+
+#carregar a imagem 
+image_file = "player.png" #coloque o nome da sua imagem aqui
+if os.patch.exists(image_file):
+    img = pygame.image.load(image_file).convert_alpha #carregar a imagem
+    img_rect = img.get_rect(center=(WIDTH // 2, HEIGHT // 2)) #centraliza a imagem
+else:
+    print("imagem nao encontrada!")
+
+#Velocidade de movimento
+SPEED = 1 # pixels por movimento
+
+#loop principal do jogo 
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+    
+   #Pega as teclas pressionadas
+     keys = pygame.key.get_pressed()
+
+    #Movimentação da imagem
+    if keys
+   
